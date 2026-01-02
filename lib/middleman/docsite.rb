@@ -31,7 +31,7 @@ module Middleman
       ENV['BUILD'] != 'true'
     end
 
-    def self.clone_repo(project, branch: 'master')
+    def self.clone_repo(project, branch: 'main')
       repo = project.repo_url
       name = "#{project.name}/#{branch}"
       dest = projects_dir.join(name)

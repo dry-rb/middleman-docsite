@@ -25,7 +25,7 @@ RSpec.describe Middleman::Docsite do
       expect(p3.name).to eql('component')
       expect(p3.repo?).to be(true)
       expect(p3.repo).to eql('https://github.com/solnic/middleman-docsite.git')
-      expect(p3.versions).to eql([{ value: '0.4', branch: 'master', component: true, dir: 'component' }])
+      expect(p3.versions).to eql([{ value: '0.4', branch: 'main', component: true, dir: 'component' }])
     end
   end
 
@@ -78,9 +78,9 @@ RSpec.describe Middleman::Docsite do
       end
 
       it 'symlinks sub-project dir from the repository' do
-        site.clone_repo(project, branch: 'master')
+        site.clone_repo(project, branch: 'main')
 
-        site.symlink_repo(project, branch: 'master', dir: 'sub_project')
+        site.symlink_repo(project, branch: 'main', dir: 'sub_project')
 
         symlink_path = site.root.join('source/gems/sub-project/0.3')
 
@@ -102,9 +102,9 @@ RSpec.describe Middleman::Docsite do
       end
 
       it 'symlinks sub-component dir from the repository' do
-        site.clone_repo(project, branch: 'master')
+        site.clone_repo(project, branch: 'main')
 
-        site.symlink_repo(project, branch: 'master', component: true)
+        site.symlink_repo(project, branch: 'main', component: true)
 
         symlink_path = site.root.join('source/gems/component/0.4')
 

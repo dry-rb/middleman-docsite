@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
-require 'bundler/setup'
+require 'bundler'
+Bundler.setup(:default, :test)
 require 'byebug'
 
 require 'middleman/docsite'

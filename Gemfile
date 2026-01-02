@@ -8,3 +8,9 @@ gemspec
 gem "rake"
 gem "rspec"
 gem "byebug"
+
+group :test do
+  gem "base64"
+  gem "bigdecimal"
+  gem "mutex_m"
+end

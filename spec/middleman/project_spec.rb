@@ -26,13 +26,13 @@ RSpec.describe Middleman::Docsite::Project do
       end
     end
 
-    context "with master" do
+    context "with main" do
       let(:attributes) do
-        { versions: [{ value: 'master' }] }
+        { versions: [{ value: 'main' }] }
       end
 
-      it 'returns master as the latest version' do
-        expect(project.latest_version).to eql("master")
+      it 'returns main as the latest version' do
+        expect(project.latest_version).to eql("main")
       end
     end
   end

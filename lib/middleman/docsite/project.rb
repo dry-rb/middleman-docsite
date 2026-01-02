@@ -64,7 +64,7 @@ module Middleman
       end
 
       def ci_badge
-        "https://img.shields.io/travis/#{org}/#{name}/master.svg?style=flat"
+        "https://github.com/#{org}/#{name}/workflows/CI/badge.svg"
       end
 
       def codeclimate_url
